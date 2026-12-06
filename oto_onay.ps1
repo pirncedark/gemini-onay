@@ -1,7 +1,7 @@
 # Antigravity oto-onay: izin kutusu cikinca "Submit" (varsayilan: Yes, allow this time) basar.
 # Tehlikeli komut gorurse basmaz, kayda yazar. Durdur: Stop-Process -Id (Get-Content $env:TEMP\ag_oto_onay.pid)
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
-$log = "D:\Masaustu\afuproject\_gorev\antigravity_oto_onay.log"
+$log = if ($env:AG_ONAY_LOG) { $env:AG_ONAY_LOG } else { Join-Path $env:TEMP "antigravity_oto_onay.log" }
 $PID | Set-Content "$env:TEMP\ag_oto_onay.pid"
 $yasak = 'logout|instance/delete|instance/restart|/restart/|rm -rf|git reset|git push --force|git clean|git stash|git restore|git checkout --|Remove-Item.*-Recurse|Format-Volume|DROP TABLE|docker (compose )?down|wsl --unregister|wsl --shutdown|dockerd'
 $A = [Windows.Automation.AutomationElement]

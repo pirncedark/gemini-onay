@@ -5,7 +5,7 @@ description: Antigravity (Gemini) masaüstü uygulamasındaki "Allow ...?" komut
 
 # gemini-onay
 
-Antigravity "This computer = Request Review" konumunda olduğu ve ~/.gemini/config/config.json bozuk olduğu için (7 Ara 2026: dosya başı kesik, bloklar tekrarlı; ayar kaydedilemiyor) her komutta onay soruyor. Bu betik o soruları Claude/kullanıcı yerine onaylar.
+Antigravity "This computer = Request Review" konumunda olduğu ve %USERPROFILE%.gemini/config/config.json bozuk olduğu için (7 Ara 2026: dosya başı kesik, bloklar tekrarlı; ayar kaydedilemiyor) her komutta onay soruyor. Bu betik o soruları Claude/kullanıcı yerine onaylar.
 
 ## Başlat (gizli pencere)
 ```powershell
